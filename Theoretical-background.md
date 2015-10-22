@@ -1,4 +1,4 @@
-# LSH implementation notes
+# Min-hashing and LSH references
 The related papers for this implementation are the following ones:
 * [On the resemblance and containment of documents by Broder](http://dl.acm.org/citation.cfm?id=830043)
 * [Syntactic Clustering of the Web by Broder et al.] (http://dl.acm.org/citation.cfm?id=283370)
